@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.0.0)
+project(test)
+set(CMAKE_CXX_STANDARD 14)
+# add_executable(app add.c div.c main.c mult.c sub.c)
+#set (SRC_LIST add.c div.c main.c mult.c sub.c)
+#add_executable(app ${SRC_LIST})
+#aux_source_directory(${PROJECT_SOURCE_DIR}/src SRC)
+include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include)
+file(GLOB SRC ${CMAKE_CURRENT_SOURCE_DIR}/src/*.c)
+
+
+#set(HOME //home/cughst/CmakeL/test1)
+#set(EXECUTABLE_OUTPUT_PATH ${HOME})
+#add_executable(app ${SRC})
+set(LIBRARY_OUTPUT_PATH /home/cughst/CmakeL/test2/aa)
+add_library(calc SHARED ${SRC})
